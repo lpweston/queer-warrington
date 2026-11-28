@@ -18,12 +18,6 @@ export const groups: GroupInfo[] = [
         icon: '/assets/icons/fb-wh.webp',
         iconAlt: 'Queer Coffee Facebook'
       },
-      { 
-        name: "",
-        link: 'https://discord.com/invite/4xFx7KuGH5',
-        icon: '/assets/icons/discord-mark-white.svg',
-        iconAlt: 'Queer Coffee Discord'
-      },
     ]
   },
   {
@@ -280,6 +274,35 @@ export const companies: GroupInfo[] = [
         icon: '/assets/icons/tiktok.webp',
         iconAlt: 'Pop-Inns TikTok'
       }
+    ],
+  },
+  {
+    name: 'Lickle Bar',
+    description: `A lickle place to have it large.<br/>
+      4 Suez Street, Warrington, United Kingdom, WA1 1EG<br/>
+      licklebar@gmail.com`,
+    icon: 'lickle-icon',
+    subtitle: "Bar",
+    imagePath: "/assets/images/lickle.jpg",
+    links: [
+      {
+      link: 'https://lickle.bigcartel.com/',
+      name: "",
+      icon: "home",
+      iconAlt: "Lickle Bar Homepage"
+      },
+      {
+        link: "https://www.instagram.com/lickle_bar/?hl=en",
+        name: "",
+        icon: '/assets/icons/Instagram_Glyph_White.svg',
+        iconAlt: "Lickle Bar Instagram"
+      },
+      {
+        link:"https://www.facebook.com/profile.php?id=61558714232949&mibextid=wwXIfr&rdid=pAIefxiFx81coCCd",
+        name: '',
+        icon: '/assets/icons/fb-wh.webp',
+        iconAlt: 'Lickle Bar Facebook'
+      },
     ],
   },
   {
